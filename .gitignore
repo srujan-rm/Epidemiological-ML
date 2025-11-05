@@ -1,0 +1,46 @@
+# ===================================================
+# 🌐 FRONTEND: React (covid-mapper)
+# ===================================================
+covid-mapper/node_modules/
+covid-mapper/build/
+covid-mapper/.env
+covid-mapper/.env.local
+covid-mapper/.env.development.local
+covid-mapper/.env.test.local
+covid-mapper/.env.production.local
+covid-mapper/.DS_Store
+covid-mapper/npm-debug.log*
+covid-mapper/yarn-debug.log*
+covid-mapper/yarn-error.log*
+covid-mapper/package-lock.json
+covid-mapper/.eslintcache
+
+# ===================================================
+# 🧠 BACKEND: FastAPI / ML / Python (backend)
+# ===================================================
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+backend/venv/
+backend/.env
+backend/.ipynb_checkpoints/
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Ignore generated plots, figures, etc.
+backend/data/
+backend/data/*csv
+backend/data/__pycache__/
+
+# ===================================================
+# 🧰 SYSTEM & EDITOR FILES
+# ===================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+.idea/
+.vscode/

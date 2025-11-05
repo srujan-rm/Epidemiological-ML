@@ -1,0 +1,4 @@
+/* remove white focus border on clicked countries */
+path:focus {
+  outline: none !important;
+}
